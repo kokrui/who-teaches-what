@@ -1527,6 +1527,15 @@
   null,
   null,
   {
+    "course_code": "CS4354",
+    "course_title": "AI Software Engineering Project",
+    "semester": 2,
+    "professors": [
+      "Muhammad Rizki Aulia Rahman MAULANA"
+    ]
+  },
+  null,
+  {
     "course_code": "CS4430",
     "course_title": "Computational Complexity",
     "semester": 2,
