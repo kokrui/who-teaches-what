@@ -2837,6 +2837,15 @@
     ]
   },
   null,
+  null,
+  {
+    "course_code": "IT2901",
+    "course_title": "Thinking and Working with AI Agents",
+    "semester": 2,
+    "professors": [
+      "SOW Jin Sze, Samanth"
+    ]
+  },
   {
     "course_code": "IT3010",
     "course_title": "Data Management for Business Analytics",
