@@ -2124,6 +2124,24 @@
     ]
   },
   null,
+  null,
+  {
+    "course_code": "CS6284",
+    "course_title": "Topics in Computer Science: Algorithms with predictions",
+    "semester": 2,
+    "professors": [
+      "External"
+    ]
+  },
+  null,
+  {
+    "course_code": "CS6285",
+    "course_title": "Topics in Computer Science: Foundations of AI Alignment",
+    "semester": 2,
+    "professors": [
+      "XIAO Jiancong"
+    ]
+  },
   {
     "course_code": "FT5002",
     "course_title": "Digital and AI Transformation in Finance",
@@ -2382,7 +2400,7 @@
   null,
   {
     "course_code": "IS3150",
-    "course_title": "Digital Media Marketing",
+    "course_title": "Digital Marketing in the Age of AI",
     "semester": 2,
     "professors": [
       "LAI Kok Fung"
@@ -2840,7 +2858,7 @@
   null,
   {
     "course_code": "IT2901",
-    "course_title": "Thinking and Working with AI Agents",
+    "course_title": "Thinking and Working with AI Agents: Principles and Practice",
     "semester": 2,
     "professors": [
       "SOW Jin Sze, Samanth"
