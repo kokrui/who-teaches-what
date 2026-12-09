@@ -660,7 +660,14 @@
       "LAM Wanli, Aileen"
     ]
   },
-  null,
+  {
+    "course_code": "CS2101",
+    "course_title": "Effective Communication for Computing Professionals",
+    "semester": 2,
+    "professors": [
+      "LAM Wanli, Aileen"
+    ]
+  },
   {
     "course_code": "CS2102",
     "course_title": "Database Systems",
@@ -833,7 +840,6 @@
     "semester": 2,
     "professors": [
       "Prabhu NATARAJAN",
-      "Akshay NARAYAN",
       "Anis Bin Yusof"
     ]
   },
@@ -963,7 +969,8 @@
     "course_title": "Agentic Software Engineering",
     "semester": 2,
     "professors": [
-      "ZHAO Jin"
+      "ZHAO Jin",
+      "Akshay NARAYAN"
     ]
   },
   {
@@ -2360,7 +2367,8 @@
     "course_title": "Digital Transformation and Leadership Communication",
     "semester": 2,
     "professors": [
-      "OH Lih Bin"
+      "OH Lih Bin",
+      "Jonathan PHAN"
     ]
   },
   {
