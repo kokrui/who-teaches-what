@@ -1725,6 +1725,15 @@
   },
   null,
   {
+    "course_code": "CS5273",
+    "course_title": "AI and Algorithms for Chip Design",
+    "semester": 2,
+    "professors": [
+      "LI We"
+    ]
+  },
+  null,
+  {
     "course_code": "CS5275",
     "course_title": "The Algorithm Designer's Toolkit",
     "semester": 2,
