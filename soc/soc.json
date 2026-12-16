@@ -2103,7 +2103,14 @@
       "John KALLAUGHER"
     ]
   },
-  null,
+  {
+    "course_code": "CS6235",
+    "course_title": "Advanced Topics in Theoretical Computer Science",
+    "semester": 2,
+    "professors": [
+      "ZHANG Yuxua"
+    ]
+  },
   null,
   {
     "course_code": "CS6240",
